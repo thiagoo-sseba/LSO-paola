@@ -1,0 +1,86 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #0d1226;
+    color: #fff;
+}
+
+
+.navbar {
+    background-color: #081036;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.navbar .logo {
+    color: #4ca3ff;
+    font-size: 22px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #d1d0d0;
+    font-weight: bold;
+}
+
+
+
+.content {
+    text-align: center;
+    padding: 30px;
+}
+
+.content h2 {
+    color: #2f64a0;
+}
+
+
+.search-box {
+    margin: 20px 0;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 50%;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+
+.imagenes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #1c2340;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+
+
+.card img {
+    width: 100%;
+    border-bottom: 2px solid #4ca3ff;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #fff;
+}
